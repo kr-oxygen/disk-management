@@ -1,0 +1,13 @@
+// Default signing settings: ad hoc signature, no certificate needed.
+// To keep Full Disk Access across rebuilds, create Local.xcconfig next to this file (it is not tracked by git):
+//
+//   PRODUCT_BUNDLE_IDENTIFIER = com.your-name.DiskManagement
+//   DEVELOPMENT_TEAM = your Team ID
+//   CODE_SIGN_STYLE = Automatic
+//   CODE_SIGN_IDENTITY = Apple Development
+
+PRODUCT_BUNDLE_IDENTIFIER = com.example.DiskManagement
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+
+#include? "Local.xcconfig"

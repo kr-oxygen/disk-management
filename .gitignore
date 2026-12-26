@@ -1,0 +1,9 @@
+build/
+.build/
+*.app
+*.dSYM/
+.DS_Store
+.claude/settings.local.json
+xcuserdata/
+Config/Local.xcconfig
+CLAUDE.local.md
